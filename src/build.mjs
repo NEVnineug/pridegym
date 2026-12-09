@@ -625,7 +625,7 @@ ${pricingSection(r)}
       <p class="eyebrow" data-reveal>Чому Pride</p>
       <h2 class="h2 mt-5" id="why-title" data-reveal style="--d:.05s">Встановлюйте<br>високі цілі!</h2>
       <p class="lead" data-reveal style="--d:.1s">Після того як ви почнете тренуватися, ми подбаємо, щоб ви отримали найкращу фітнес-програму. Наші експерти й сучасне обладнання — виграшна комбінація.</p>
-      <div class="benefits__photo" data-reveal style="--d:.15s">${img(r, 'clubs/balabana/05', 'Силова зона залу Pride на Балабана, 12', { sizes: '(min-width:1000px) 40vw, 100vw' })}</div>
+      <div class="benefits__photo" data-reveal style="--d:.15s">${img(r, 'clubs/basarab/05', 'Функціональна зона залу Pride на Ольги Басараб, 3', { sizes: '(min-width:1000px) 40vw, 100vw' })}</div>
     </div>
     <ul class="benefit-list">
       ${benefits.map((b, i) => `
